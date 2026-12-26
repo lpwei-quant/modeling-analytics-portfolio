@@ -18,18 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5246,
-      "sha256": "1452f98e300e794a194abd3f90d8a1064d7c9e965ae86a345f9e24ce2b9592af"
-    },
-    {
-      "path": "application/README.md",
-      "bytes": 6160,
-      "sha256": "d0b967eb0a23903bb9c8baf5d0ee9afde94ade06effe7a5efa405bca2afee8db"
-    },
-    {
-      "path": "application/experience.json",
-      "bytes": 5692,
-      "sha256": "f68c509280aefbbd1b4a33ebe77a7cad9e91fbe10110039cd63f9cecf287a01d"
+      "bytes": 5969,
+      "sha256": "cdb6cae845f0fda2a2a6b0c6c5a9a226d94d40dfdbc940e215872f6295238ef9"
     },
     {
       "path": "assets/agriculture-distribution.png",
@@ -78,18 +68,18 @@
     },
     {
       "path": "docs/contribution-and-ai.md",
-      "bytes": 2204,
-      "sha256": "ce91b8008e496d7fb39ae7fa056c4abf2f2a3bceb50f2333a0c1a9d5390a2e50"
+      "bytes": 1095,
+      "sha256": "d44488995b09f2d0fb683902243e9a9a321e168fa363caccc49857d60bdc022c"
     },
     {
       "path": "docs/verification.md",
-      "bytes": 3913,
-      "sha256": "4577ebd4ad51f368f2b37c5ec72feb375bbec546a96c4ba136a75410cbb26f67"
+      "bytes": 4055,
+      "sha256": "215ba2aef974f56279e8592a0b06abb88c8a80672ff6aed32f7ae59a915495d3"
     },
     {
       "path": "output/pdf/modeling-analytics-portfolio.pdf",
-      "bytes": 731643,
-      "sha256": "439a5753804bf70bdb4e29207b5bebbf20e2d88b5fb91da5ef4197d4a5c2cc3f"
+      "bytes": 721295,
+      "sha256": "ec6d9b7cec17146d8bd835b141837a0dbf43af341729f283942cd41f4e2f806e"
     },
     {
       "path": "papers/README.md",
@@ -113,8 +103,8 @@
     },
     {
       "path": "projects/agriculture-2024/README.md",
-      "bytes": 5843,
-      "sha256": "04cfdad33c1dba6509310f5d8613ab13f54ce896f7eb09da8568baadf7767b7b"
+      "bytes": 6232,
+      "sha256": "39020ef72f1f98d432a6e8a2222c79d3b82626b0d0ac2d3e06650f01b1a12425"
     },
     {
       "path": "projects/agriculture-2024/data-source.md",
@@ -333,8 +323,8 @@
     },
     {
       "path": "projects/microgrid-2026/README.md",
-      "bytes": 5232,
-      "sha256": "53745ff2c8074236eae7f3306e1110d3eff6f6d82914c4b63afaa9c64c45ef88"
+      "bytes": 5475,
+      "sha256": "d66f53f425fefd663703ee22e8a3d06fb94dd64ad137f1a39e4a5176465435ed"
     },
     {
       "path": "projects/microgrid-2026/data/F04_q1_dispatch.csv",
@@ -543,13 +533,23 @@
     },
     {
       "path": "scripts/build_portfolio.py",
-      "bytes": 14959,
-      "sha256": "173c58ce94c6a8d3ef513696832ec14b2204f1cbff53dfc986e718f463bae4bd"
+      "bytes": 14890,
+      "sha256": "2f1bafa7fbc0b4fe315848150cf921ea42c32baf3fb85839fa160afce3c3241b"
     },
     {
       "path": "scripts/check_portfolio.py",
-      "bytes": 4228,
-      "sha256": "d4285c449e466e778760638f637e28ea8062eeae7c4d98e0762f23f60b790145"
+      "bytes": 3899,
+      "sha256": "88e2bfb75b73ec007866690d265f9929f78578e47b20a24e375d4b819c115a83"
+    },
+    {
+      "path": "scripts/compare_plans.py",
+      "bytes": 3556,
+      "sha256": "0307a67c38a4edb94458dc01a30e39d6113f2fe37bf2ceb3d6319d82c4262bf6"
+    },
+    {
+      "path": "tests/test_compare.py",
+      "bytes": 902,
+      "sha256": "f7e9fc44d5690fe3709cbd0f7be694659983e2fd7d8c6137a7fa9461ab27ec5a"
     }
   ]
 }
